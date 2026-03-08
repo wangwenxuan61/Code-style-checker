@@ -1,0 +1,34 @@
+include:
+  - "*"
+exclude:
+  - ".git/*"
+  - "node_modules/*"
+  - "build/*"
+enabled_dimensions:
+  - comment
+  - naming
+  - complexity
+  - lint
+  - antipattern
+weights:
+  comment: 25
+  naming: 25
+  complexity: 20
+  lint: 20
+  antipattern: 10
+naming_style_overrides:
+  python: snake_case
+  shell: snake_case
+  java: camelCase
+external_linters:
+  enabled: true
+  timeout_sec: 8
+  commands:
+    python: "pylint \"{file}\""
+    c: "clang-tidy \"{file}\" --"
+    c++: "clang-tidy \"{file}\" --"
+    javascript: "eslint \"{file}\" -f unix"
+    typescript: "eslint \"{file}\" -f unix"
+    java: "checkstyle \"{file}\""
+    c#: "dotnet format --verify-no-changes \"{file}\""
+    go: "golangci-lint run \"{file}\""

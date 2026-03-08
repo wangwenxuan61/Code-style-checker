@@ -1,0 +1,41 @@
+# IDE
+.idea/
+.vscode/
+
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+dist/
+
+# CMake / Ninja artifacts
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+# Binaries and debug symbols
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.exp
+
+# Logs and temp
+*.log
+*.tmp
+
+# Generated reports
+shitcheck-report.md
+shitcheck-report.json
+
+# OS junk
+Thumbs.db
+.DS_Store
